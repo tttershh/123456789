@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "name": "Шоколадный торт",
+    "description": "Нежный шоколадный бисквит с кремом.",
+    "price": 25.00,
+    "image": "/images/chocolate_cake.jpg",
+    "category": "cakes"
+  },
+  {
+    "id": 2,
+    "name": "Кекс с черникой",
+    "description": "Ароматный кекс с черничной начинкой.",
+    "price": 10.00,
+    "image": "/images/blueberry_muffin.jpg",
+    "category": "muffins"
+  },
+  {
+    "id": 3,
+    "name": "Эклер",
+    "description": "Пирожное с ванильным кремом и шоколадной глазурью.",
+    "price": 5.50,
+    "image": "/images/eclair.jpg",
+    "category": "pastries"
+  }
+  ,
+  {
+    "id": 4,
+    "name": "Ягодный чизкейк",
+    "description": "Сливочный чизкейк с ассорти из свежих ягод.",
+    "price": 28.00,
+    "image": "/images/berry_cheesecake.jpg",
+    "category": "cakes"
+  },
+  {
+    "id": 5,
+    "name": "Красный бархат",
+    "description": "Торт красный бархат с нежным кремом маскарпоне.",
+    "price": 30.00,
+    "image": "/images/red_velvet.jpg",
+    "category": "cakes"
+  },
+  {
+    "id": 6,
+    "name": "Макаронсы",
+    "description": "Ассорти разноцветных французских макаронс.",
+    "price": 12.00,
+    "image": "/images/macarons.jpg",
+    "category": "cookies"
+  },
+  {
+    "id": 7,
+    "name": "Медовик",
+    "description": "Классический медовый торт со сметанным кремом.",
+    "price": 22.00,
+    "image": "/images/medovik.jpg",
+    "category": "cakes"
+  },
+  {
+    "id": 8,
+    "name": "Фруктовый тарт",
+    "description": "Хрустящий тарт с заварным кремом и свежими фруктами.",
+    "price": 18.00,
+    "image": "/images/fruit_tart.jpg",
+    "category": "tarts"
+  },
+  {
+    "id": 9,
+    "name": "Безе",
+    "description": "Воздушные безе, украшенные карамелью.",
+    "price": 8.00,
+    "image": "/images/meringue.jpg",
+    "category": "cookies"
+  }
+]
